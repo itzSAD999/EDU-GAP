@@ -1,0 +1,77 @@
+﻿
+> frontend@0.0.0 lint
+> eslint .
+
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\PerformanceArchives.tsx
+  25:110  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\PerformanceArchives.tsx:25:110
+  23 |     // Generate stable random points to satisfy React purity rules
+  24 |     const leaderboardData = useMemo(() => [
+> 25 |         { rank: 1, name: 'Ama Osei', points: 12450, shield: 'GOLD', identity: 'AMA OSEI', weekly: Math.floor(Math.random() * 500) },
+     |                                                                                                              ^^^^^^^^^^^^^ Cannot call impure function
+  26 |         { rank: 2, name: 'Anonymous Falcon', points: 11820, shield: 'SILVER', identity: 'KWABENA A.', weekly: Math.floor(Math.random() * 500) },
+  27 |         { rank: 3, name: 'Silent Scholar', points: 10900, shield: 'BRONZE', identity: 'ADDO M.', weekly: Math.floor(Math.random() * 500) },
+  28 |         { rank: 4, name: 'YOUR RANK', points: 10250, shield: 'ELITE', identity: 'YOU', self: true, weekly: Math.floor(Math.random() * 500) }  react-hooks/purity
+  26:122  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\PerformanceArchives.tsx:26:122
+  24 |     const leaderboardData = useMemo(() => [
+  25 |         { rank: 1, name: 'Ama Osei', points: 12450, shield: 'GOLD', identity: 'AMA OSEI', weekly: Math.floor(Math.random() * 500) },
+> 26 |         { rank: 2, name: 'Anonymous Falcon', points: 11820, shield: 'SILVER', identity: 'KWABENA A.', weekly: Math.floor(Math.random() * 500) },
+     |                                                                                                                          ^^^^^^^^^^^^^ Cannot call impure function
+  27 |         { rank: 3, name: 'Silent Scholar', points: 10900, shield: 'BRONZE', identity: 'ADDO M.', weekly: Math.floor(Math.random() * 500) },
+  28 |         { rank: 4, name: 'YOUR RANK', points: 10250, shield: 'ELITE', identity: 'YOU', self: true, weekly: Math.floor(Math.random() * 500) }
+  29 |     ], []);                                             react-hooks/purity
+  27:117  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\PerformanceArchives.tsx:27:117
+  25 |         { rank: 1, name: 'Ama Osei', points: 12450, shield: 'GOLD', identity: 'AMA OSEI', weekly: Math.floor(Math.random() * 500) },
+  26 |         { rank: 2, name: 'Anonymous Falcon', points: 11820, shield: 'SILVER', identity: 'KWABENA A.', weekly: Math.floor(Math.random() * 500) },
+> 27 |         { rank: 3, name: 'Silent Scholar', points: 10900, shield: 'BRONZE', identity: 'ADDO M.', weekly: Math.floor(Math.random() * 500) },
+     |                                                                                                                     ^^^^^^^^^^^^^ Cannot call impure function
+  28 |         { rank: 4, name: 'YOUR RANK', points: 10250, shield: 'ELITE', identity: 'YOU', self: true, weekly: Math.floor(Math.random() * 500) }
+  29 |     ], []);
+  30 |                                                                                              react-hooks/purity
+  28:119  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\PerformanceArchives.tsx:28:119
+  26 |         { rank: 2, name: 'Anonymous Falcon', points: 11820, shield: 'SILVER', identity: 'KWABENA A.', weekly: Math.floor(Math.random() * 500) },
+  27 |         { rank: 3, name: 'Silent Scholar', points: 10900, shield: 'BRONZE', identity: 'ADDO M.', weekly: Math.floor(Math.random() * 500) },
+> 28 |         { rank: 4, name: 'YOUR RANK', points: 10250, shield: 'ELITE', identity: 'YOU', self: true, weekly: Math.floor(Math.random() * 500) }
+     |                                                                                                                       ^^^^^^^^^^^^^ Cannot call impure function
+  29 |     ], []);
+  30 |
+  31 |     const pastResults = [                                                                                                                                                                                                       react-hooks/purity
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\Profile.tsx
+  9:5  error  'CheckCircle2' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\RemediationHub.tsx
+  11:5  error  'Sparkles' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\teacher\TeacherClassSpace.tsx
+  112:54  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\teacher\TeacherClassSpace.tsx:112:54
+  110 |
+  111 |     const uploadMaterial = (topicId: number, subtopicId: number) => {
+> 112 |         const fileName = "Lecture_Ref_" + Math.floor(Math.random() * 100) + ".pdf";
+      |                                                      ^^^^^^^^^^^^^ Cannot call impure function
+  113 |         setTopics(topics.map(t => t.id === topicId
+  114 |             ? {
+  115 |                 ...t,  react-hooks/purity
+
+Γ£û 7 problems (7 errors, 0 warnings)
+

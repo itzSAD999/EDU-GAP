@@ -1,0 +1,73 @@
+﻿
+> frontend@0.0.0 lint
+> eslint .
+
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\admin\SchoolSettings.tsx
+  1:10  error  'useState' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\auth\Register.tsx
+  3:20  error  'LogIn' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\ClassSpace.tsx
+  18:17  error  '_id' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  85:71  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\FocusHub.tsx
+  1:10  error  'useNavigate' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\PerformanceAnalytics.tsx
+   4:5   error  'Target' is defined but never used             @typescript-eslint/no-unused-vars
+   5:5   error  'Zap' is defined but never used                @typescript-eslint/no-unused-vars
+   6:5   error  'History' is defined but never used            @typescript-eslint/no-unused-vars
+   9:5   error  'Skull' is defined but never used              @typescript-eslint/no-unused-vars
+  12:5   error  'ChevronRight' is defined but never used       @typescript-eslint/no-unused-vars
+  13:5   error  'Play' is defined but never used               @typescript-eslint/no-unused-vars
+  14:5   error  'Brain' is defined but never used              @typescript-eslint/no-unused-vars
+  15:5   error  'GraduationCap' is defined but never used      @typescript-eslint/no-unused-vars
+  16:5   error  'School' is defined but never used             @typescript-eslint/no-unused-vars
+  20:11  error  'navigate' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\PerformanceArchives.tsx
+  191:137  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\PerformanceArchives.tsx:191:137
+  189 |                                 <div className="text-right">
+  190 |                                     <div className="text-xs font-black text-white tabular-nums tracking-tighter italic">{student.points.toLocaleString()} XP</div>
+> 191 |                                     <div className="text-[8px] font-black text-emerald-500 uppercase tracking-widest mt-1">+{Math.floor(Math.random() * 500)} THIS WEEK</div>
+      |                                                                                                                                         ^^^^^^^^^^^^^ Cannot call impure function
+  192 |                                 </div>
+  193 |                             </div>
+  194 |                         ))}  react-hooks/purity
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\Profile.tsx
+  9:5  error  'CheckCircle2' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\QuizSession.tsx
+   32:17  error  '_id' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  271:89  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  293:86  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\student\RemediationHub.tsx
+  11:5  error  'Sparkles' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\teacher\TeacherClassSpace.tsx
+  29:60  error  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-explicit-any
+  97:54  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\Yenpa\OneDrive\Desktop\edu gap ai\frontend\src\pages\teacher\TeacherClassSpace.tsx:97:54
+   95 |
+   96 |     const uploadMaterial = (topicId: number, subtopicId: number) => {
+>  97 |         const fileName = "Lecture_Ref_" + Math.floor(Math.random() * 100) + ".pdf";
+      |                                                      ^^^^^^^^^^^^^ Cannot call impure function
+   98 |         setTopics(topics.map(t => t.id === topicId
+   99 |             ? {
+  100 |                 ...t,  react-hooks/purity
+
+Γ£û 23 problems (23 errors, 0 warnings)
+
+
